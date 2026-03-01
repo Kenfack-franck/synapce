@@ -1,0 +1,13 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created. — Created.
+- [x] Clarify Project Requirements — Next.js, TypeScript, App Router, Tailwind, initial Synapce workflow pages.
+- [x] Scaffold the Project — Project scaffolded in current directory with create-next-app.
+- [x] Customize the Project — Added landing, selection, orchestration route, components, and patient data scaffold.
+- [x] Install Required Extensions — No extensions required by project setup info.
+- [x] Compile the Project — `npm run build` succeeds.
+- [x] Create and Run Task — Skipped (existing npm scripts are sufficient for build/dev).
+- [ ] Launch the Project — Pending user confirmation for preferred launch mode.
+- [x] Ensure Documentation is Complete — README updated and this file cleaned from comments.
+
+- Work through each checklist item systematically.
+- Keep communication concise and focused.
+- Follow development best practices.
